@@ -1,0 +1,23 @@
+<a routerLink="/cadastrar-tarefa"> Ir Para a tela de Cadastros</a>
+
+<h2>Lista de Tarefas</h2>
+
+<p>Total de Tarefas Cadastradas atualmente: {{listaTarefas.length }}</p>
+<p>Total de Tarefas Concluídas: {{ qntConcluidas }}</p>
+<p>Total de Tarefas Pendentes: {{ qntPendentes }}</p>
+
+@if (listaTarefas.length === 0 ) {
+<h3>Nenhuma Tarefa Cadastrada</h3>
+}
+
+@for (task of listaTarefas; track $index) {
+<li>
+    <div class = "taskAdicionada">
+        <h3 class="conteudo" [ngClass]="{'tarefaConcluida': task.concluida }">{{ task.titulo }}</h3>
+        <p class="conteudo" [ngClass]="{'tarefaConcluida': task.concluida }">Conteúdo da tarefa: {{ task.conteudo }}</p>
+        <p class="conteudo" [ngClass]="{'tarefaConcluida': task.concluida }">Data: {{ task.data }}</p>
+        <button class="botaoConcluir" [disabled]=clicado (click)="concluir(task.id)"> {{ task.clicado ? 'Concluído!' : 'Concluir' }}</button>
+        <button class="botaoRemover" (click)="remover(task.id)">Remover</button>
+    </div>
+</li>
+}

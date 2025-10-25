@@ -1,0 +1,36 @@
+.taskAdicionada {
+    margin: 5px;
+    background-color: yellow;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+.conteudo {
+    margin: 5px;
+
+}
+
+.botaoRemover {
+    width: 100px;
+    height: 50px;
+    align-self: flex-end;
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+}
+
+.botaoConcluir {
+    width: 100px;
+    height: 50px;
+    align-self: flex-end;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+}
+
+.tarefaConcluida{
+    text-decoration: line-through;
+    color: rgb(125, 125, 125);
+}

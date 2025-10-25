@@ -1,0 +1,11 @@
+<a routerLink="/lista-tarefas">Acessar a Lista de Tarefas</a>
+
+<h2>Cadastrar Tarefas</h2>
+
+<form (ngSubmit)="adicionarTarefa()">
+    <input [(ngModel)]="titulo" name="titulo" placeholder="Insira o nome da tarefa">
+    <br><br>
+    <input [(ngModel)]="conteudo" name="conteudo" placeholder="Escreva o que deve conter na tarefa">
+    <br><br>
+    <button class="btn btn-success" type="submit">Adicionar nova tarefa</button>
+</form>
